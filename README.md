@@ -1,4 +1,3 @@
-Hi! I'm Hasnain Ahmed! 
 BS AI Student | Aspiring Software Engineer | Exploring Web Development, Python & AI Integration 🚀
 
 <!---
